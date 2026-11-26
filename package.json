@@ -8,9 +8,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "nest build",
-    "start": "node dist/main.js",
-    "start:dev": "nest start --watch",
+    "build": "node init && nest build",
+    "start": "node init && node dist/main.js",
+    "start:dev": "node init && nest start --watch",
     "db:migrate": "node scripts/migrate.cjs",
     "test": "jest --runInBand",
     "test:cov": "jest --coverage --runInBand"
@@ -26,6 +26,7 @@
     "dotenv": "^16.4.5",
     "firebase-admin": "^14.0.0",
     "mysql2": "^3.14.0",
+    "node-fetch": "^3.3.2",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1"
   },
